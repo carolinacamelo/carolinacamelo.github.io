@@ -31,7 +31,7 @@ listing:
 ::: {.hero-text}
 [I turn science into pictures and stories.]{.hero-title .h1 .d-block}
 
-[I am a biologist and visual science communicator. For nearly a decade I've been translating complex cell and developmental biology into clear visual stories.]{.hero-lead .d-block}
+[I am a biologist and visual science communicator. For nearly a decade I have been translating complex cell and developmental biology into clear visual stories.]{.hero-lead .d-block}
 :::
 
 ::: {#hero-strip}
