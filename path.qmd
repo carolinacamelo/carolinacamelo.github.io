@@ -11,7 +11,7 @@ subtitle: "Research, science communication and service"
 ### Postdoctoral Researcher
 [Sep 2022 – present · Institute of Science and Technology Austria (ISTA), Heisenberg group]{.when}
 
-Cell–cell adhesion and embryo geometry in early ascidian (*Phallusia*) development. Funded by an FWF ESPRIT fellowship (2024–2027), after an initial Marie Skłodowska-Curie COFUND fellowship (IST-BRIDGE, 2022–2024).
+Cell–cell adhesion and embryo geometry in early ascidian (*Phallusia*) development. Funded by an FWF ESPRIT fellowship (2024–2028), after an initial Marie Skłodowska-Curie COFUND fellowship (IST-BRIDGE, 2022–2024).
 
 ### PhD in Biology
 [2016 – 2021 · University of Münster, Luschnig group]{.when}
