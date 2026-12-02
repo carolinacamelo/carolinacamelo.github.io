@@ -3,15 +3,6 @@ title: "Illustration & Communication"
 subtitle: "Translating complex science into clear, engaging visual stories."
 page-layout: full
 listing:
-  # Moving strip at the top: every project with `showcase: true`
-  - id: showcase
-    contents: projects
-    include:
-      showcase: true
-    sort: "date desc"
-    template: _filmstrip.ejs
-    feed: false
-
   # One grid per section, filled from each project's `portfolio-section:` field
   - id: section-2d
     contents: projects
@@ -46,9 +37,6 @@ listing:
     image-height: 260px
     feed: false
 ---
-
-::: {#showcase}
-:::
 
 Over the past decade, I have illustrated cell and developmental biology for the scientific community and for the general public: figures for my own papers, schematics and series for colleagues and reviews, and design for institutional events and outreach. Click any piece for the full image and its story.
 

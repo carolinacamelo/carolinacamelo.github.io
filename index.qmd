@@ -3,17 +3,26 @@ pagetitle: "Carolina Camelo"
 page-layout: full
 toc: false
 listing:
-  id: featured
-  contents: illustration/projects
-  include:
-    featured: true
-  type: grid
-  grid-columns: 3
-  sort: "date desc"
-  max-items: 3
-  fields: [image, title, categories]
-  image-height: 220px
-  feed: false
+  # Moving columns in the hero: 2D illustrations with `showcase: true`
+  - id: hero-strip
+    contents: illustration/projects
+    include:
+      showcase: true
+      portfolio-section: 2d
+    sort: "date desc"
+    template: _hero-columns.ejs
+    feed: false
+  - id: featured
+    contents: illustration/projects
+    include:
+      featured: true
+    type: grid
+    grid-columns: 3
+    sort: "date desc"
+    max-items: 3
+    fields: [image, title, categories]
+    image-height: 220px
+    feed: false
 ---
 
 <!-- The page title is hidden; the hero below acts as the heading. -->
@@ -25,7 +34,8 @@ listing:
 [I am a biologist and visual science communicator. For nearly a decade I've been translating complex cell and developmental biology into clear visual stories.]{.hero-lead .d-block}
 :::
 
-![](assets/img/hero.webp){fig-alt="Illustration of a flowering plant with a magnified view of a root cell, from my auxin signalling schematic for ISTA News." .lightbox-skip}
+::: {#hero-strip}
+:::
 :::
 
 ::: {.doors}

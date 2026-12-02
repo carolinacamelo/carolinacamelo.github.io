@@ -10,7 +10,7 @@ project:
 website:
   title: "Carolina Camelo"
   description: "Carolina Camelo, biologist and visual science communicator."  # shown by search engines and link previews
-  # site-url: https://TODO.com          # TODO: set once the domain is chosen (needed for social cards / sitemap)
+  site-url: https://carolinacamelo.github.io   # change this if you get your own domain later
   favicon: assets/img/favicon.svg
   page-navigation: true
   back-to-top-navigation: true

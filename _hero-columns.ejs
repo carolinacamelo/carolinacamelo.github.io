@@ -1,0 +1,17 @@
+```{=html}
+<%
+  // Split the pieces into two columns (every other piece), so each column shows different work
+  const cols = [items.filter((_, i) => i % 2 === 0), items.filter((_, i) => i % 2 === 1)];
+%>
+<div class="vstrip" role="region" aria-label="Selected work">
+<% cols.forEach((col, ci) => { %>
+  <div class="vcol vcol-<%= ci %>"><div class="vtrack">
+  <% for (const pass of [0, 1, 2]) { for (const item of col) { %>
+    <a class="vitem" href="<%- item.path %>"<% if (pass > 0) { %> aria-hidden="true" tabindex="-1"<% } %> title="<%= item.title %>">
+      <img src="<%- item.image %>" alt="<%= pass === 0 ? (item['image-alt'] || item.title) : '' %>" loading="lazy">
+    </a>
+  <% } } %>
+  </div></div>
+<% }) %>
+</div>
+```
