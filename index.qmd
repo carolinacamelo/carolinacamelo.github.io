@@ -54,6 +54,16 @@ My research on how early embryos build their shape, and my publications.
 :::
 :::
 
+## News
+
+::: {.news}
+- [Dec 2026]{.news-date} [New in the portfolio: a [3D zebrafish embryo](illustration/projects/2026-zebrafish-embryo-3d/index.qmd), modelled and animated in Blender]{.news-text}
+- [Autumn 2026]{.news-date} [Science Communication course, UC Santa Cruz Extension]{.news-text}
+- [Aug 2026]{.news-date} [Guest researcher at the [AITHYRA Life Sciences School](science/outreach.qmd#talks-and-lab-visits) for Ukrainian high-school students]{.news-text}
+- [Jul 2026]{.news-date} [[Meet the Scientist](science/outreach.qmd#talks-and-lab-visits): a public talk and lab tour on embryonic development, with VISTA Science]{.news-text}
+- [Feb–Mar 2025]{.news-date} [[Job shadowing](path.qmd#communication-outreach) in the ISTA Communications Department]{.news-text}
+:::
+
 ## Featured work
 
 ::: {#featured}

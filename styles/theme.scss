@@ -282,3 +282,9 @@ main h2::before { content: ""; width: .55rem; height: .55rem; background: $accen
 // Looping animation on a project page (e.g. the 3D zebrafish embryo)
 .project-video { margin: 0 auto 2rem; max-width: 560px; }
 .project-video video { display: block; width: 100%; height: auto; }
+
+// Homepage "News" list: date on the left, text on the right
+.news ul { list-style: none; padding-left: 0; margin: 0 0 2.5rem; }
+.news li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid $line; }
+.news-date { color: $accent-warm; font-weight: 600; font-size: .95rem; white-space: nowrap; }
+@media (max-width: 575px) { .news li { grid-template-columns: 1fr; gap: .1rem; } }

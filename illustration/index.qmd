@@ -38,7 +38,7 @@ listing:
     feed: false
 ---
 
-Over the past decade, I have illustrated cell and developmental biology for the scientific community and for the general public: figures for my own papers, schematics and series for colleagues and reviews, and design for institutional events and outreach. Click any piece for the full image and its story.
+Over the past decade, I have illustrated cell and developmental biology for the scientific community and for the general public: figures for my own papers, schematics and series for colleagues and reviews, and design for institutional events and outreach. In early 2025, I shadowed the ISTA Communications Department, an unusual step for a postdoc, working alongside the science writers, the social media team and the press-release journalist; in autumn 2026, I followed UC Santa Cruz's Science Communication course. Click any piece for the full image and its story.
 
 ::: {.portfolio-section}
 ## 2D Illustration {#illustration-2d}

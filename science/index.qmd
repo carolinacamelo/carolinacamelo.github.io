@@ -7,7 +7,7 @@ Take eight balls and try to pack them together: there are many ways to do it. Em
 
 ![Each species packs its first cells in its own way: the first divisions of the mouse, the worm *C. elegans* and sea squirts. Illustration: Carolina Camelo.](../assets/img/species-cleavage.webp){width="70%" fig-align="center" fig-alt="Three rows of embryo drawings, from one cell to many, for the mouse, the worm C. elegans and sea squirts. Each species arranges its cells in a different pattern: loose and rotated in the mouse, elongated in the worm, and in symmetric blocks of four in sea squirts."}
 
-I trained as a biochemist and have spent my research career in cell and developmental biology. During my PhD in Münster, I studied how the tubes of the fruit fly's breathing system connect to each other. Now, as a postdoc in the Morphogenesis in Development group at ISTA, I work on early embryos of the sea squirt *Phallusia*.
+I trained as a biochemist in Lisbon and have spent my research career in cell and developmental biology, in very different research settings across Europe. During my PhD at the University of Münster in Germany, I studied how the tubes of the fruit fly's breathing system connect to each other. Now, as a postdoc in the Morphogenesis in Development group at ISTA, an international research institute near Vienna, Austria, I work on early embryos of the sea squirt *Phallusia*.
 
 ::: {.doors .three}
 ::: {.door}
