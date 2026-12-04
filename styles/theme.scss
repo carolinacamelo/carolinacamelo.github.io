@@ -116,6 +116,11 @@ img { border-radius: 4px; }
   object-fit: contain !important;
   background: #fff;
 }
+// Covers with their own coloured background fill the whole box instead (no white side strips)
+.quarto-grid-item .thumbnail-image[src*="2026-zebrafish-embryo-3d"],
+.quarto-grid-item p.card-img-top > img[src*="2026-zebrafish-embryo-3d"] {
+  object-fit: cover !important;
+}
 
 // ---------- Portfolio: moving strip ("filmstrip") ----------
 // The strip shows every project twice in a row and slides left by exactly
@@ -273,3 +278,7 @@ main h2::before { content: ""; width: .55rem; height: .55rem; background: $accen
 // The About greeting ("Hi, I'm Carolina") is in terracotta instead, without the square
 .quarto-about-trestles .about-contents h2:first-of-type { color: $accent-warm; display: block; }
 .quarto-about-trestles .about-contents h2:first-of-type::before { display: none; }
+
+// Looping animation on a project page (e.g. the 3D zebrafish embryo)
+.project-video { margin: 0 auto 2rem; max-width: 560px; }
+.project-video video { display: block; width: 100%; height: auto; }

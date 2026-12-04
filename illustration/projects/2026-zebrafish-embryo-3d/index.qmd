@@ -1,0 +1,29 @@
+---
+title: "Zebrafish Embryo in 3D"
+date: 2026-12-01
+description: "A 3D cutaway of a zebrafish embryo showing its different layers during embryogenesis."
+image: cover.webp
+image-alt: "A 3D zebrafish embryo cut open to show its layers: blue enveloping-layer cells on the outside, pink deep cells beneath, and the cream yolk syncytial layer with its nuclei over the yolk, with an orange and green band at the margin."
+categories: [3D, Illustration]
+featured: true
+portfolio-section: 3d
+showcase: false
+client: "Tushna Kapoor (ISTA), research figure"
+resources:
+  - animation.mp4
+  - animation-poster.webp
+---
+
+::: {.project-meta}
+[**For** {{< meta client >}}]{}
+:::
+
+```{=html}
+<figure class="project-video">
+  <video src="animation.mp4" poster="animation-poster.webp" autoplay muted loop playsinline aria-label="Animation: the zebrafish embryo is cut open step by step to reveal its layers."></video>
+</figure>
+```
+
+![](figure.webp){fig-alt="A 3D zebrafish embryo cut open to show its layers: EVL, deep cells, iYSL, yolk and eYSL. Three close-ups on the right show the EVL over the deep cells, the deep cells next to the iYSL nuclei, and the eYSL with tight junctions and actin above the yolk." group="gallery"}
+
+Cut open in 3D, this zebrafish embryo reveals the layers that build the early embryo: from the enveloping layer on the outside, through the deep cells, to the yolk syncytial layer that wraps the yolk. Three close-ups zoom in on where these layers meet.
