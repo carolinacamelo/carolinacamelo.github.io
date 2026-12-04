@@ -4,7 +4,7 @@ date: 2026-12-01
 description: "A 3D cutaway of a zebrafish embryo showing its different layers during embryogenesis."
 image: cover.webp
 image-alt: "A 3D zebrafish embryo cut open to show its layers: blue enveloping-layer cells on the outside, pink deep cells beneath, and the cream yolk syncytial layer with its nuclei over the yolk, with an orange and green band at the margin."
-categories: [3D, Illustration]
+categories: [3D, Animation, Illustration]
 featured: true
 portfolio-section: 3d
 showcase: false
